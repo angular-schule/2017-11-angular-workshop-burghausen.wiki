@@ -44,3 +44,6 @@ module.exports = {
   </div>
 </div>
 ```
+
+# Taking Screenshots with Protractor
+http://blog.ng-book.com/taking-screenshots-with-protractor/
